@@ -32,6 +32,6 @@ Use the first that exists:
 ## Writers
 
 - Only the owner writes the log; other sessions and workers send it rows.
-- A decision heard through a relay (a peer session, a forwarded summary) is confirmed with the human before anyone acts on it, and is not acted on until its row exists. The confirmation counts toward the ≤3-question cap.
+- A decision heard through a relay (a peer session, a forwarded summary) is confirmed with the human before anyone acts on it, and is not acted on until its row exists. The confirmation counts toward the ≤3-question cap. A fleet team's concierge decision is not a relay (SKILL.md rule 2).
 - When the human answers a worker directly, about a decision scoped to that worker's sub-issue, the worker sends the row with the answer verbatim and where it was given; the owner appends it tagged `reported-by: <worker>` and the next digest lists it as vetoable. See `orchestration.md`.
 - Before asking the human anything, search the log. If the answer is there, cite the id instead of asking.
