@@ -22,7 +22,7 @@ Evidence from a 2026 multi-session study: five parallel sessions produced 90 orc
 ## Orchestrator duties
 
 - Own the project's decision log when the header names this session; otherwise send rows to its owner. Nobody keeps decisions in a second file (a brief, an issue, a notes file).
-- Confirm any relayed decision (heard secondhand from a peer or a summary) with the human before acting on it or logging it as theirs. Each confirmation counts toward the ≤3 questions like any other decision.
+- Confirm any relayed decision (heard secondhand from a peer or a summary) with the human before acting on it or logging it as theirs. Each confirmation counts toward the ≤3 questions like any other decision. A fleet team's concierge decision is not a relay (SKILL.md rule 2).
 - Own the human-action queue, migration and sequence-number allocation, and merge order (only the next PR in line rebases).
 - Send one digest per human attention burst, in the format in `human-surfaces.md`.
 - Verify worker claims against GitHub before relaying them.

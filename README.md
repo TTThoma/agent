@@ -7,6 +7,7 @@ Portable Agent Skills for taking a feature from intent through implementation an
 - `understand-pr` reconstructs an unfamiliar PR from its code and diff before reading the author's rationale.
 - `reviewer-map` turns a final PR into a human-first reading order with execution paths, semantic and mechanical diff groups, and complexity hotspots.
 - `feature-workflow` orchestrates issue/idea shaping, plan review, implementation, verification, isolated reconstruction, intent comparison, reviewer mapping, human approval, and SHA-verified publication.
+- `fleet-team` gives each session on a [fleet](https://github.com/brizzai/fleet) team its role's rules: the orchestrator records and dispatches, the concierge shows the user one item at a time, and workers build with `feature-workflow` and report back.
 
 The canonical packages live in `skills/`. The checked-in `.agents/skills/` and `.claude/skills/` links make them available when either tool is launched inside this repository.
 

@@ -1,6 +1,6 @@
 ---
 name: feature-workflow
-description: Take an issue or feature idea from intent to merged code under a fixed human attention budget, with risk-tiered gates, a shared decision log, evidence instead of code reading for routine changes, and patch-bound approvals. Use when a change needs a trustworthy, reviewable delivery workflow rather than a single coding pass, especially when several agent sessions work in parallel.
+description: Take an issue or feature idea from intent to merged code under a fixed human attention budget, with risk-tiered gates, a shared decision log, evidence instead of code reading for routine changes, and patch-bound approvals. Use when a change needs a trustworthy, reviewable delivery workflow rather than a single coding pass. Use it in the session that builds the change (on a fleet team, the worker), not in a session that only coordinates others.
 ---
 
 # Feature Workflow (v2)
@@ -57,7 +57,7 @@ The default tier is **T2** until the ledger's path classification says otherwise
 ## Operating rules
 
 1. **Human-only actions first.** In `shape`, list every key, payment method, top-up, account, legal/ToS check and spend cap the work needs, with exact amounts. Ask for all of them in the first message, not when blocked.
-2. **One decision channel.** Decisions live in the project's one decision log, which has one named owner; not in chat, peer relays or a second file. Check the log before asking. Never re-ask a settled decision, and never act on a relayed decision until the human has confirmed it and its row is in the log.
+2. **One decision channel.** Decisions live in the project's one decision log, which has one named owner; not in chat, peer relays or a second file. Check the log before asking. Never re-ask a settled decision, and never act on a relayed decision until the human has confirmed it and its row is in the log. One exception: on a fleet team, a `DECISION:` the orchestrator forwards word for word from the human's concierge, with its item number, is the human's own word. Log it as `by: human (concierge, <item>)` and act on it without asking again.
 3. **Shared code has one owner and its own PR.** A vendor or feature PR never modifies a shared layer. Shared-code changes go in a separate T2 PR owned by the layer owner; the others wait or build against a merged base. Never stack on a peer session's unmerged branch.
 4. **Split before showing.** If `classify` reports must-read lines over budget, split the PR before writing the packet: shared change → vendor layer + one pilot → mechanical fan-out → fixtures.
 5. **Evidence over reading.** A T1 code change is approvable only when the conformance suite and the relevant invariant tests pass and the live-proof table is filled. A T1 change to text or tests only is approvable when the tests pass and its diff, ≤40 changed lines, is shown in full in the packet. If that evidence cannot be produced, the change is T2.
